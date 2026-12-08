@@ -1,0 +1,33 @@
+ 
+  Electron-phonon coupling constant, lambda 
+ 
+ Broadening   0.0020 lambda       0.8176 dos(Ef) 51.1238 omega_ln [K]     78.6742
+ Broadening   0.0040 lambda       0.6615 dos(Ef) 48.2272 omega_ln [K]    102.8929
+ Broadening   0.0060 lambda       0.6117 dos(Ef) 46.1310 omega_ln [K]    114.6369
+ Broadening   0.0080 lambda       0.5839 dos(Ef) 44.5466 omega_ln [K]    125.1183
+ Broadening   0.0100 lambda       0.5637 dos(Ef) 43.4654 omega_ln [K]    135.2213
+ Broadening   0.0120 lambda       0.5493 dos(Ef) 42.7692 omega_ln [K]    143.8174
+ Broadening   0.0140 lambda       0.5413 dos(Ef) 42.4307 omega_ln [K]    150.1802
+ Broadening   0.0160 lambda       0.5391 dos(Ef) 42.4358 omega_ln [K]    154.2736
+ Broadening   0.0180 lambda       0.5415 dos(Ef) 42.7122 omega_ln [K]    156.5466
+ Broadening   0.0200 lambda       0.5466 dos(Ef) 43.1551 omega_ln [K]    157.6061
+ Broadening   0.0220 lambda       0.5529 dos(Ef) 43.6698 omega_ln [K]    157.9658
+ Broadening   0.0240 lambda       0.5596 dos(Ef) 44.1916 omega_ln [K]    157.9690
+ Broadening   0.0260 lambda       0.5661 dos(Ef) 44.6866 omega_ln [K]    157.8112
+ Broadening   0.0280 lambda       0.5725 dos(Ef) 45.1436 omega_ln [K]    157.5884
+ Broadening   0.0300 lambda       0.5787 dos(Ef) 45.5644 omega_ln [K]    157.3394
+ Broadening   0.0320 lambda       0.5850 dos(Ef) 45.9572 omega_ln [K]    157.0735
+ Broadening   0.0340 lambda       0.5913 dos(Ef) 46.3309 omega_ln [K]    156.7889
+ Broadening   0.0360 lambda       0.5979 dos(Ef) 46.6927 omega_ln [K]    156.4825
+ Broadening   0.0380 lambda       0.6047 dos(Ef) 47.0471 omega_ln [K]    156.1535
+ Broadening   0.0400 lambda       0.6117 dos(Ef) 47.3961 omega_ln [K]    155.8047
+ Broadening   0.0420 lambda       0.6189 dos(Ef) 47.7390 omega_ln [K]    155.4417
+ Broadening   0.0440 lambda       0.6261 dos(Ef) 48.0741 omega_ln [K]    155.0716
+ Broadening   0.0460 lambda       0.6333 dos(Ef) 48.3985 omega_ln [K]    154.7015
+ Broadening   0.0480 lambda       0.6404 dos(Ef) 48.7095 omega_ln [K]    154.3376
+ Broadening   0.0500 lambda       0.6472 dos(Ef) 49.0044 omega_ln [K]    153.9851
+ Broadening   0.0520 lambda       0.6537 dos(Ef) 49.2811 omega_ln [K]    153.6473
+ Broadening   0.0540 lambda       0.6599 dos(Ef) 49.5381 omega_ln [K]    153.3262
+ Broadening   0.0560 lambda       0.6657 dos(Ef) 49.7745 omega_ln [K]    153.0226
+ Broadening   0.0580 lambda       0.6712 dos(Ef) 49.9902 omega_ln [K]    152.7361
+ Broadening   0.0600 lambda       0.6762 dos(Ef) 50.1852 omega_ln [K]    152.4653
