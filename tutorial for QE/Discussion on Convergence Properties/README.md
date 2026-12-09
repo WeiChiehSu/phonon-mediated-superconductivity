@@ -235,3 +235,6 @@ Only when the second parameter is greater than 18 (18×18×18) do the calculated
 
 Therefore, whether the K-point grid used in the second step for DFPT self-consistent calculations is dense enough is an important factor affecting the accuracy of phonon calculations!
 
+![圖片描述](https://github.com/WeiChiehSu/phonon-mediated-superconductivity/blob/main/tutorial%20for%20QE/Discussion%20on%20Convergence%20Properties/phonondos%20k-mesh%20compare.png)
+
+
