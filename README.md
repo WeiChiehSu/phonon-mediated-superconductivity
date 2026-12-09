@@ -55,6 +55,8 @@ If the mathematical formulas appear too complicated, you may focus on the final 
 
 3.Discussion on Convergence Properties
 
+4.QE_Phonon code
+
 這裡是QE實作toturial,裡面介紹了如何安裝QE,如何計算材料的電子能帶,如何計算材料的電子態密度,如何計算材料的電子投影軌域能帶,如何對晶格結構進行放鬆,如何計算聲子譜,聲子態密度和Eliashberg譜函數且使用Mcmillan Allen Dynes function去計算材料的超導轉溫度.
 
 This tutorial introduces how to install QE, calculate the electronic band structure, density of states (DOS), projected orbital band structure, and how to relax crystal structures. It also demonstrates how to compute phonon dispersion relations, phonon density of states (PDOS), and the Eliashberg spectral function, as well as how to use the McMillan–Allen–Dynes function to evaluate the superconducting transition temperature (Tc) of materials.
