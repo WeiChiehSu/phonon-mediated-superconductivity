@@ -9,7 +9,7 @@
 ![圖片描述](https://github.com/WeiChiehSu/phonon-mediated-superconductivity/blob/main/tutorial%20for%20QE/QE_Phonon%20code/6Nb(111)_total_a2F.png)
 ![圖片描述](https://github.com/WeiChiehSu/phonon-mediated-superconductivity/blob/main/tutorial%20for%20QE/6Nb(111)_mode_resolved_a2F.png)
 ## phonon_EPC_analysis_3_in_1.py
-![圖片描述](https://github.com/WeiChiehSu/phonon-mediated-superconductivity/blob/main/tutorial%20for%20QE/6Nb(111)_phonon_EPC_analysis.png)
+![圖片描述](https://github.com/WeiChiehSu/phonon-mediated-superconductivity/blob/main/tutorial%20for%20QE/QE_Phonon%20code/6Nb(111)_phonon_EPC_analysis.png)
 ## phonon_Tc.py
 ![圖片描述](https://github.com/WeiChiehSu/phonon-mediated-superconductivity/blob/main/tutorial%20for%20QE/lambda.png)
 ![圖片描述](https://github.com/WeiChiehSu/phonon-mediated-superconductivity/blob/main/tutorial%20for%20QE/omega_ln.png)
