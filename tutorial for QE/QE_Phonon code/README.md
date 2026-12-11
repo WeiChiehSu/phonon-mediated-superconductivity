@@ -15,3 +15,7 @@
 ![圖片描述](https://github.com/WeiChiehSu/phonon-mediated-superconductivity/blob/main/tutorial%20for%20QE/QE_Phonon%20code/omega_ln.png)
 ![圖片描述](https://github.com/WeiChiehSu/phonon-mediated-superconductivity/blob/main/tutorial%20for%20QE/QE_Phonon%20code/dos_Ef.png)
 ![圖片描述](https://github.com/WeiChiehSu/phonon-mediated-superconductivity/blob/main/tutorial%20for%20QE/QE_Phonon%20code/Tc.png)
+## phonon_linewidth.py
+![圖片描述](https://github.com/WeiChiehSu/phonon-mediated-superconductivity/blob/main/tutorial%20for%20QE/QE_Phonon%20code/6Nb_Total%20Linewidth-dispersion.png)
+## phonon_scatter_strength.py
+![圖片描述](https://github.com/WeiChiehSu/phonon-mediated-superconductivity/blob/main/tutorial%20for%20QE/QE_Phonon%20code/6Nb_G_q.png)
